@@ -1,0 +1,104 @@
+[
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/reliable_udp.dir/src/main.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/main.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/main.cpp",
+  "output": "CMakeFiles/reliable_udp.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/reliable_udp.dir/src/packet.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/packet.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/packet.cpp",
+  "output": "CMakeFiles/reliable_udp.dir/src/packet.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/reliable_udp.dir/src/window.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/window.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/window.cpp",
+  "output": "CMakeFiles/reliable_udp.dir/src/window.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/reliable_udp.dir/src/sender.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/sender.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/sender.cpp",
+  "output": "CMakeFiles/reliable_udp.dir/src/sender.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/reliable_udp.dir/src/receiver.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/receiver.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/receiver.cpp",
+  "output": "CMakeFiles/reliable_udp.dir/src/receiver.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/reliable_udp.dir/src/loss_sim.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/loss_sim.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/loss_sim.cpp",
+  "output": "CMakeFiles/reliable_udp.dir/src/loss_sim.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_packet.dir/tests/test_packet.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/tests/test_packet.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/tests/test_packet.cpp",
+  "output": "CMakeFiles/test_packet.dir/tests/test_packet.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_packet.dir/src/packet.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/packet.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/packet.cpp",
+  "output": "CMakeFiles/test_packet.dir/src/packet.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_window.dir/tests/test_window.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/tests/test_window.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/tests/test_window.cpp",
+  "output": "CMakeFiles/test_window.dir/tests/test_window.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_window.dir/src/window.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/window.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/window.cpp",
+  "output": "CMakeFiles/test_window.dir/src/window.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_window.dir/src/packet.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/packet.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/packet.cpp",
+  "output": "CMakeFiles/test_window.dir/src/packet.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_e2e.dir/tests/test_e2e.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/tests/test_e2e.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/tests/test_e2e.cpp",
+  "output": "CMakeFiles/test_e2e.dir/tests/test_e2e.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_e2e.dir/src/packet.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/packet.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/packet.cpp",
+  "output": "CMakeFiles/test_e2e.dir/src/packet.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_e2e.dir/src/window.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/window.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/window.cpp",
+  "output": "CMakeFiles/test_e2e.dir/src/window.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_e2e.dir/src/sender.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/sender.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/sender.cpp",
+  "output": "CMakeFiles/test_e2e.dir/src/sender.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_e2e.dir/src/receiver.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/receiver.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/receiver.cpp",
+  "output": "CMakeFiles/test_e2e.dir/src/receiver.cpp.o"
+},
+{
+  "directory": "/home/deveshroy/Desktop/reliable_UDP/build",
+  "command": "/usr/bin/c++  -I/home/deveshroy/Desktop/reliable_UDP/include -fuse-ld=bfd -fuse-ld=bfd -std=gnu++17 -o CMakeFiles/test_e2e.dir/src/loss_sim.cpp.o -c /home/deveshroy/Desktop/reliable_UDP/src/loss_sim.cpp",
+  "file": "/home/deveshroy/Desktop/reliable_UDP/src/loss_sim.cpp",
+  "output": "CMakeFiles/test_e2e.dir/src/loss_sim.cpp.o"
+}
+]

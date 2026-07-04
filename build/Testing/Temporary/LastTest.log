@@ -1,0 +1,835 @@
+Start testing: Jul 02 17:22 IST
+----------------------------------------------------------
+1/3 Testing: test_packet
+1/3 Test: test_packet
+Command: "/home/deveshroy/Desktop/reliable_UDP/build/test_packet"
+Directory: /home/deveshroy/Desktop/reliable_UDP/build
+"test_packet" start time: Jul 02 17:22 IST
+Output:
+----------------------------------------------------------
+test_basic_serialization passed!
+test_corrupt_packet passed!
+test_corrupt_header passed!
+All packet tests passed!
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_packet" end time: Jul 02 17:22 IST
+"test_packet" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: test_window
+2/3 Test: test_window
+Command: "/home/deveshroy/Desktop/reliable_UDP/build/test_window"
+Directory: /home/deveshroy/Desktop/reliable_UDP/build
+"test_window" start time: Jul 02 17:22 IST
+Output:
+----------------------------------------------------------
+test_basic_window passed!
+test_window_timeout passed!
+All window tests passed!
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"test_window" end time: Jul 02 17:22 IST
+"test_window" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: test_e2e
+3/3 Test: test_e2e
+Command: "/home/deveshroy/Desktop/reliable_UDP/build/test_e2e"
+Directory: /home/deveshroy/Desktop/reliable_UDP/build
+"test_e2e" start time: Jul 02 17:22 IST
+Output:
+----------------------------------------------------------
+Generating test file...
+
+============================================
+Running E2E Test: Sender Drop=0%, Receiver Drop=0%
+============================================
+Receiver: Listening on port 9001...
+Sender: Read 100 chunks from file. Starting transfer to 127.0.0.1:9001...
+[SEND] Data packet. Seq=0/100
+[RCV] Expected packet received. Seq=0. AckNum=1
+[RCV ACK] Cumulative ACK. AckNum=1, window base advanced to 1
+[RCV ACK] Cumulative ACK. AckNum=2, window base advanced to 2
+[RCV ACK] Cumulative ACK. AckNum=3, window base advanced to 3
+[RCV ACK] Cumulative ACK. AckNum=4, window base advanced to 4
+[RCV ACK] Cumulative ACK. AckNum=5, window base advanced to 5
+[RCV ACK] Cumulative ACK. AckNum=6, window base advanced to 6
+[RCV ACK] Cumulative ACK. AckNum=7, window base advanced to 7
+[RCV ACK] Cumulative ACK. AckNum=8, window base advanced to 8
+[RCV ACK] Cumulative ACK. AckNum=9, window base advanced to 9
+[RCV ACK] Cumulative ACK. AckNum=10, window base advanced to 10
+[RCV ACK] Cumulative ACK. AckNum=11, window base advanced to 11
+[RCV ACK] Cumulative ACK. AckNum=12, window base advanced to 12
+[RCV ACK] Cumulative ACK. AckNum=13, window base advanced to 13
+[RCV ACK] Cumulative ACK. AckNum=14, window base advanced to 14
+[RCV ACK] Cumulative ACK. AckNum=15, window base advanced to 15
+[RCV ACK] Cumulative ACK. AckNum=16, window base advanced to 16
+[RCV ACK] Cumulative ACK. AckNum=17, window base advanced to 17
+[RCV ACK] Cumulative ACK. AckNum=18, window base advanced to 18
+[RCV ACK] Cumulative ACK. AckNum=19, window base advanced to 19
+[RCV ACK] Cumulative ACK. AckNum=20, window base advanced to 20
+[RCV ACK] Cumulative ACK. AckNum=21, window base advanced to 21
+[RCV ACK] Cumulative ACK. AckNum=22, window base advanced to 22
+[RCV ACK] Cumulative ACK. AckNum=23, window base advanced to 23
+[RCV ACK] Cumulative ACK. AckNum=24, window base advanced to 24
+[RCV ACK] Cumulative ACK. AckNum=25, window base advanced to 25
+[RCV ACK] Cumulative ACK. AckNum=26, window base advanced to 26
+[RCV ACK] Cumulative ACK. AckNum=27, window base advanced to 27
+[RCV ACK] Cumulative ACK. AckNum=28, window base advanced to 28
+[RCV ACK] Cumulative ACK. AckNum=29, window base advanced to 29
+[RCV ACK] Cumulative ACK. AckNum=30, window base advanced to 30
+[RCV ACK] Cumulative ACK. AckNum=31, window base advanced to 31
+[RCV ACK] Cumulative ACK. AckNum=32, window base advanced to 32
+[RCV ACK] Cumulative ACK. AckNum=33, window base advanced to 33
+[RCV ACK] Cumulative ACK. AckNum=34, window base advanced to 34
+[RCV ACK] Cumulative ACK. AckNum=35, window base advanced to 35
+[RCV ACK] Cumulative ACK. AckNum=36, window base advanced to 36
+[RCV ACK] Cumulative ACK. AckNum=37, window base advanced to 37
+[RCV ACK] Cumulative ACK. AckNum=38, window base advanced to 38
+[RCV ACK] Cumulative ACK. AckNum=39, window base advanced to 39
+[RCV ACK] Cumulative ACK. AckNum=40, window base advanced to 40
+[RCV ACK] Cumulative ACK. AckNum=41, window base advanced to 41
+[RCV ACK] Cumulative ACK. AckNum=42, window base advanced to 42
+[RCV ACK] Cumulative ACK. AckNum=43, window base advanced to 43
+[RCV ACK] Cumulative ACK. AckNum=44, window base advanced to 44
+[RCV ACK] Cumulative ACK. AckNum=45, window base advanced to 45
+[RCV ACK] Cumulative ACK. AckNum=46, window base advanced to 46
+[RCV ACK] Cumulative ACK. AckNum=47, window base advanced to 47
+[RCV ACK] Cumulative ACK. AckNum=48, window base advanced to 48
+[RCV ACK] Cumulative ACK. AckNum=49, window base advanced to 49
+[RCV ACK] Cumulative ACK. AckNum=50, window base advanced to 50
+[RCV ACK] Cumulative ACK. AckNum=51, window base advanced to 51
+[RCV ACK] Cumulative ACK. AckNum=52, window base advanced to 52
+[RCV ACK] Cumulative ACK. AckNum=53, window base advanced to 53
+[RCV ACK] Cumulative ACK. AckNum=54, window base advanced to 54
+[RCV ACK] Cumulative ACK. AckNum=55, window base advanced to 55
+[RCV ACK] Cumulative ACK. AckNum=56, window base advanced to 56
+[RCV ACK] Cumulative ACK. AckNum=57, window base advanced to 57
+[RCV ACK] Cumulative ACK. AckNum=58, window base advanced to 58
+[RCV ACK] Cumulative ACK. AckNum=59, window base advanced to 59
+[RCV ACK] Cumulative ACK. AckNum=60, window base advanced to 60
+[RCV ACK] Cumulative ACK. AckNum=61, window base advanced to 61
+[RCV ACK] Cumulative ACK. AckNum=62, window base advanced to 62
+[RCV ACK] Cumulative ACK. AckNum=63, window base advanced to 63
+[RCV ACK] Cumulative ACK. AckNum=64, window base advanced to 64
+[RCV ACK] Cumulative ACK. AckNum=65, window base advanced to 65
+[RCV ACK] Cumulative ACK. AckNum=66, window base advanced to 66
+[RCV ACK] Cumulative ACK. AckNum=67, window base advanced to 67
+[RCV ACK] Cumulative ACK. AckNum=68, window base advanced to 68
+[RCV ACK] Cumulative ACK. AckNum=69, window base advanced to 69
+[RCV ACK] Cumulative ACK. AckNum=70, window base advanced to 70
+[RCV ACK] Cumulative ACK. AckNum=71, window base advanced to 71
+[RCV ACK] Cumulative ACK. AckNum=72, window base advanced to 72
+[RCV ACK] Cumulative ACK. AckNum=73, window base advanced to 73
+[RCV ACK] Cumulative ACK. AckNum=74, window base advanced to 74
+[RCV ACK] Cumulative ACK. AckNum=75, window base advanced to 75
+[RCV ACK] Cumulative ACK. AckNum=76, window base advanced to 76
+[RCV ACK] Cumulative ACK. AckNum=77, window base advanced to 77
+[RCV ACK] Cumulative ACK. AckNum=78, window base advanced to 78
+[RCV ACK] Cumulative ACK. AckNum=79, window base advanced to 79
+[RCV ACK] Cumulative ACK. AckNum=80, window base advanced to 80
+[RCV ACK] Cumulative ACK. AckNum=81, window base advanced to 81
+[RCV ACK] Cumulative ACK. AckNum=82, window base advanced to 82
+[RCV ACK] Cumulative ACK. AckNum=83, window base advanced to 83
+[RCV ACK] Cumulative ACK. AckNum=84, window base advanced to 84
+[RCV ACK] Cumulative ACK. AckNum=85, window base advanced to 85
+[RCV ACK] Cumulative ACK. AckNum=86, window base advanced to 86
+[RCV ACK] Cumulative ACK. AckNum=87, window base advanced to 87
+[RCV ACK] Cumulative ACK. AckNum=88, window base advanced to 88
+[RCV ACK] Cumulative ACK. AckNum=89, window base advanced to 89
+[RCV ACK] Cumulative ACK. AckNum=90, window base advanced to 90
+[RCV ACK] Cumulative ACK. AckNum=91, window base advanced to 91
+[RCV ACK] Cumulative ACK. AckNum=92, window base advanced to 92
+[RCV ACK] Cumulative ACK. AckNum=93, window base advanced to 93
+[SEND] FIN packet. Seq=100
+[RCV ACK] Cumulative ACK. AckNum=94, window base advanced to 94
+[RCV ACK] Cumulative ACK. AckNum=95, window base advanced to 95
+[RCV] FIN packet. Seq=100. Sending FIN ACK...
+[RCV ACK] Cumulative ACK. AckNum=96, window base advanced to 96
+[RCV ACK] Cumulative ACK. AckNum=97, window base advanced to 97
+[RCV ACK] Cumulative ACK. AckNum=98, window base advanced to 98
+[RCV ACK] Cumulative ACK. AckNum=99, window base advanced to 99
+[RCV ACK] Cumulative ACK. AckNum=100, window base advanced to 100
+[RCV ACK] Cumulative ACK. AckNum=101, window base advanced to 101
+Sender: FIN ACK received. Transfer complete!
+Receiver: Finished receiving file successfully!
+E2E Test Passed!
+
+============================================
+Running E2E Test: Sender Drop=10%, Receiver Drop=0%
+============================================
+Receiver: Listening on port 9002...
+Sender: Read 100 chunks from file. Starting transfer to 127.0.0.1:9002...
+[SEND] Data packet. Seq=0/100
+[RCV] Expected packet received. Seq=0. AckNum=1
+[RCV ACK] Cumulative ACK. AckNum=1, window base advanced to 1
+[RCV ACK] Cumulative ACK. AckNum=2, window base advanced to 2
+[RCV ACK] Cumulative ACK. AckNum=3, window base advanced to 3
+[RCV ACK] Cumulative ACK. AckNum=4, window base advanced to 4
+[RCV ACK] Cumulative ACK. AckNum=5, window base advanced to 5
+[RCV ACK] Cumulative ACK. AckNum=6, window base advanced to 6
+[RCV ACK] Cumulative ACK. AckNum=7, window base advanced to 7
+[RCV OUT-OF-ORDER] Seq=13, Expected=11. Buffered. Buffer size=1
+[RCV ACK] Cumulative ACK. AckNum=8, window base advanced to 8
+[RCV OUT-OF-ORDER] Seq=14, Expected=11. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=9, window base advanced to 9
+[RCV OUT-OF-ORDER] Seq=15, Expected=11. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=10, window base advanced to 10
+[RCV OUT-OF-ORDER] Seq=16, Expected=11. Buffered. Buffer size=4
+[RCV ACK] Cumulative ACK. AckNum=11, window base advanced to 11
+[RCV OUT-OF-ORDER] Seq=17, Expected=11. Buffered. Buffer size=5
+[RCV OUT-OF-ORDER] Seq=18, Expected=11. Buffered. Buffer size=6
+[TIMEOUT] Packet 11 timed out. Triggering GBN retransmission from base 11...
+[RETRANSMIT] Seq=11
+[RETRANSMIT] Seq=12
+[RETRANSMIT] Seq=13
+[RETRANSMIT] Seq=14
+[RETRANSMIT] Seq=15
+[RETRANSMIT] Seq=16
+[RETRANSMIT] Seq=17
+[RETRANSMIT] Seq=18
+[RCV ACK] Cumulative ACK. AckNum=12, window base advanced to 12
+[TIMEOUT] Packet 12 timed out. Triggering GBN retransmission from base 12...
+[RETRANSMIT] Seq=12
+[RETRANSMIT] Seq=13
+[BUFFER FLUSH] Writing buffered packet Seq=13
+[BUFFER FLUSH] Writing buffered packet Seq=14
+[RETRANSMIT] Seq=14
+[BUFFER FLUSH] Writing buffered packet Seq=15
+[BUFFER FLUSH] Writing buffered packet Seq=16
+[BUFFER FLUSH] Writing buffered packet Seq=17
+[BUFFER FLUSH] Writing buffered packet Seq=18
+[RETRANSMIT] Seq=15
+[RCV DUP] Seq=13, Expected=19. Sending ACK=19
+[RETRANSMIT] Seq=16
+[RCV DUP] Seq=14, Expected=19. Sending ACK=19
+[RETRANSMIT] Seq=17
+[RCV DUP] Seq=15, Expected=19. Sending ACK=19
+[RETRANSMIT] Seq=18
+[RCV DUP] Seq=16, Expected=19. Sending ACK=19
+[RETRANSMIT] Seq=19
+[RCV DUP] Seq=17, Expected=19. Sending ACK=19
+[RCV ACK] Cumulative ACK. AckNum=19, window base advanced to 19
+[RCV DUP] Seq=18, Expected=19. Sending ACK=19
+[RCV OUT-OF-ORDER] Seq=20, Expected=19. Buffered. Buffer size=1
+[RCV OUT-OF-ORDER] Seq=22, Expected=19. Buffered. Buffer size=2
+[RCV OUT-OF-ORDER] Seq=23, Expected=19. Buffered. Buffer size=3
+[RCV OUT-OF-ORDER] Seq=24, Expected=19. Buffered. Buffer size=4
+[RCV OUT-OF-ORDER] Seq=25, Expected=19. Buffered. Buffer size=5
+[RCV OUT-OF-ORDER] Seq=26, Expected=19. Buffered. Buffer size=6
+[TIMEOUT] Packet 19 timed out. Triggering GBN retransmission from base 19...
+[RETRANSMIT] Seq=19
+[RETRANSMIT] Seq=20
+[RETRANSMIT] Seq=21
+[RETRANSMIT] Seq=22
+[RETRANSMIT] Seq=23
+[RCV OUT-OF-ORDER] Seq=21, Expected=19. Buffered. Buffer size=7
+[RETRANSMIT] Seq=24
+[RETRANSMIT] Seq=25
+[RETRANSMIT] Seq=26
+[TIMEOUT] Packet 19 timed out. Triggering GBN retransmission from base 19...
+[RETRANSMIT] Seq=19
+[RETRANSMIT] Seq=20
+[BUFFER FLUSH] Writing buffered packet Seq=20
+[BUFFER FLUSH] Writing buffered packet Seq=21
+[BUFFER FLUSH] Writing buffered packet Seq=22
+[RETRANSMIT] Seq=21
+[RETRANSMIT] Seq=22
+[BUFFER FLUSH] Writing buffered packet Seq=23
+[BUFFER FLUSH] Writing buffered packet Seq=24
+[BUFFER FLUSH] Writing buffered packet Seq=25
+[BUFFER FLUSH] Writing buffered packet Seq=26
+[RETRANSMIT] Seq=23
+[RETRANSMIT] Seq=24
+[RCV DUP] Seq=20, Expected=27. Sending ACK=27
+[RETRANSMIT] Seq=25
+[RCV DUP] Seq=21, Expected=27. Sending ACK=27
+[RETRANSMIT] Seq=26
+[RCV DUP] Seq=22, Expected=[RCV ACK] Cumulative ACK. AckNum=2727, window base advanced to 27. Sending ACK=
+27
+[RCV DUP] Seq=23, Expected=27. Sending ACK=27
+[RCV DUP] Seq=24, Expected=27. Sending ACK=27
+[RCV DUP] Seq=25, Expected=27. Sending ACK=27
+[RCV ACK] Cumulative ACK. AckNum=28, window base advanced to 28
+[RCV OUT-OF-ORDER] Seq=34, Expected=32. Buffered. Buffer size=1
+[RCV ACK] Cumulative ACK. AckNum=29, window base advanced to 29
+[RCV OUT-OF-ORDER] Seq=35, Expected=32. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=30, window base advanced to 30
+[RCV OUT-OF-ORDER] Seq=36, Expected=32. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=31, window base advanced to 31
+[RCV OUT-OF-ORDER] Seq=37, Expected=32. Buffered. Buffer size=4
+[RCV ACK] Cumulative ACK. AckNum=32, window base advanced to 32
+[RCV OUT-OF-ORDER] Seq=38, Expected=32. Buffered. Buffer size=5
+[RCV OUT-OF-ORDER] Seq=39, Expected=32. Buffered. Buffer size=6
+[TIMEOUT] Packet 32 timed out. Triggering GBN retransmission from base 32...
+[RETRANSMIT] Seq=32
+[RETRANSMIT] Seq=33
+[RETRANSMIT] Seq=34
+[RETRANSMIT] Seq=35
+[RETRANSMIT] Seq=36
+[RETRANSMIT] Seq=37
+[RETRANSMIT] Seq=38
+[RETRANSMIT] Seq=39
+[RCV ACK] Cumulative ACK. AckNum=33, window base advanced to 33
+[SEND] Data packet. Seq=40/100
+[RCV OUT-OF-ORDER] Seq=40, Expected=33. Buffered. Buffer size=7
+[TIMEOUT] Packet 33 timed out. Triggering GBN retransmission from base 33...
+[RETRANSMIT] Seq=33
+[RETRANSMIT] Seq=34
+[BUFFER FLUSH] Writing buffered packet Seq=34
+[BUFFER FLUSH] Writing buffered packet Seq=35
+[BUFFER FLUSH] Writing buffered packet Seq=36
+[BUFFER FLUSH] Writing buffered packet Seq=37
+[BUFFER FLUSH] Writing buffered packet Seq=38
+[RETRANSMIT] Seq=35
+[RETRANSMIT] Seq=36
+[RETRANSMIT] Seq=37
+[BUFFER FLUSH] Writing buffered packet Seq=39
+[BUFFER FLUSH] Writing buffered packet Seq=40
+[RETRANSMIT] Seq=38
+[RCV DUP] Seq=34, Expected=41. Sending ACK=41
+[RETRANSMIT] Seq=39
+[RCV DUP] Seq=35, Expected=41. Sending ACK=41
+[RETRANSMIT] Seq=40
+[RCV ACK] Cumulative ACK. AckNum=41, window base advanced to 41
+[RCV DUP] Seq=37, Expected=41. Sending ACK=41
+[RCV DUP] Seq=38, Expected=41. Sending ACK=41
+[RCV DUP] Seq=39, Expected=41. Sending ACK=41
+[RCV DUP] Seq=40, Expected=41. Sending ACK=41
+[RCV ACK] Cumulative ACK. AckNum=42, window base advanced to 42
+[RCV ACK] Cumulative ACK. AckNum=43, window base advanced to 43
+[RCV ACK] Cumulative ACK. AckNum=44, window base advanced to 44
+[RCV ACK] Cumulative ACK. AckNum=45, window base advanced to 45
+[RCV ACK] Cumulative ACK. AckNum=46, window base advanced to 46
+[RCV ACK] Cumulative ACK. AckNum=47, window base advanced to 47
+[RCV OUT-OF-ORDER] Seq=52, Expected=51. Buffered. Buffer size=1
+[RCV OUT-OF-ORDER] Seq=53, Expected=51. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=48, window base advanced to 48
+[RCV OUT-OF-ORDER] Seq=54, Expected=51. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=49, window base advanced to 49
+[RCV OUT-OF-ORDER] Seq=55, Expected=51. Buffered. Buffer size=4
+[RCV ACK] Cumulative ACK. AckNum=50, window base advanced to 50
+[RCV OUT-OF-ORDER] Seq=56, Expected=51. Buffered. Buffer size=5
+[RCV ACK] Cumulative ACK. AckNum=51, window base advanced to 51
+[RCV OUT-OF-ORDER] Seq=57, Expected=51. Buffered. Buffer size=6
+[RCV OUT-OF-ORDER] Seq=58, Expected=51. Buffered. Buffer size=7
+[TIMEOUT] Packet 51 timed out. Triggering GBN retransmission from base 51...
+[RETRANSMIT] Seq=51
+[RETRANSMIT] Seq=52
+[BUFFER FLUSH] Writing buffered packet Seq=52
+[RETRANSMIT] Seq=53
+[BUFFER FLUSH] Writing buffered packet Seq=53
+[BUFFER FLUSH] Writing buffered packet Seq=54
+[RETRANSMIT] Seq=54
+[RETRANSMIT] Seq=55
+[BUFFER FLUSH] Writing buffered packet Seq=55
+[RETRANSMIT] Seq=56
+[BUFFER FLUSH] Writing buffered packet Seq=56
+[BUFFER FLUSH] Writing buffered packet Seq=57
+[BUFFER FLUSH] Writing buffered packet Seq=58
+[RETRANSMIT] Seq=57
+[RETRANSMIT] Seq=58
+[RCV DUP] Seq=52, Expected=59. Sending ACK=59
+[RCV ACK] Cumulative ACK. AckNum=59, window base advanced to 59
+[RCV DUP] Seq=53, Expected=59. Sending ACK=59
+[RCV DUP] Seq=54, Expected=59. Sending ACK=59
+[RCV DUP] Seq=55, Expected=59. Sending ACK=59
+[RCV DUP] Seq=57, Expected=59. Sending ACK=59
+[RCV DUP] Seq=58, Expected=59. Sending ACK=59
+[RCV OUT-OF-ORDER] Seq=61, Expected=60. Buffered. Buffer size=1
+[RCV ACK] Cumulative ACK. AckNum=60, window base advanced to 60
+[RCV OUT-OF-ORDER] Seq=62, Expected=60. Buffered. Buffer size=2
+[RCV OUT-OF-ORDER] Seq=63, Expected=60. Buffered. Buffer size=3
+[RCV OUT-OF-ORDER] Seq=64, Expected=60. Buffered. Buffer size=4
+[RCV OUT-OF-ORDER] Seq=65, Expected=60. Buffered. Buffer size=5
+[RCV OUT-OF-ORDER] Seq=66, Expected=60. Buffered. Buffer size=6
+[RCV OUT-OF-ORDER] Seq=67, Expected=60. Buffered. Buffer size=7
+[TIMEOUT] Packet 60 timed out. Triggering GBN retransmission from base 60...
+[RETRANSMIT] Seq=60
+[RETRANSMIT] Seq=61
+[BUFFER FLUSH] Writing buffered packet Seq=61
+[BUFFER FLUSH] Writing buffered packet Seq=62
+[RETRANSMIT] Seq=62
+[RETRANSMIT] Seq=63
+[BUFFER FLUSH] Writing buffered packet Seq=63
+[BUFFER FLUSH] Writing buffered packet Seq=64
+[BUFFER FLUSH] Writing buffered packet Seq=65
+[BUFFER FLUSH] Writing buffered packet Seq=66
+[BUFFER FLUSH] Writing buffered packet Seq=67
+[RETRANSMIT] Seq=64
+[RCV DUP] Seq=61, Expected=68. Sending ACK=68
+[RETRANSMIT] Seq=65
+[RCV DUP] Seq=62, Expected=68. Sending ACK=68
+[RETRANSMIT] Seq=66
+[RCV DUP] Seq=63, Expected=68. Sending ACK=68
+[RETRANSMIT] Seq=67
+[RCV ACK] Cumulative ACK. AckNum=68, window base advanced to 68
+[RCV DUP] Seq=64, Expected=68. Sending ACK=68
+[RCV DUP] Seq=65, Expected=68. Sending ACK=68
+[RCV DUP] Seq=66, Expected=68. Sending ACK=68
+[RCV DUP] Seq=67, Expected=68. Sending ACK=68
+[RCV OUT-OF-ORDER] Seq=74, Expected=72. Buffered. Buffer size=1
+[RCV ACK] Cumulative ACK. AckNum=69, window base advanced to 69
+[RCV OUT-OF-ORDER] Seq=75, Expected=72. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=70, window base advanced to 70
+[RCV OUT-OF-ORDER] Seq=76, Expected=72. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=71, window base advanced to 71
+[RCV OUT-OF-ORDER] Seq=77, Expected=72. Buffered. Buffer size=4
+[RCV ACK] Cumulative ACK. AckNum=72, window base advanced to 72
+[RCV OUT-OF-ORDER] Seq=78, Expected=72. Buffered. Buffer size=5
+[RCV OUT-OF-ORDER] Seq=79, Expected=72. Buffered. Buffer size=6
+[TIMEOUT] Packet 72 timed out. Triggering GBN retransmission from base 72...
+[RETRANSMIT] Seq=72
+[RETRANSMIT] Seq=73
+[RETRANSMIT] Seq=74
+[RETRANSMIT] Seq=75
+[RETRANSMIT] Seq=76
+[RETRANSMIT] Seq=77
+[RETRANSMIT] Seq=78
+[RETRANSMIT] Seq=79
+[TIMEOUT] Packet 72 timed out. Triggering GBN retransmission from base 72...
+[RETRANSMIT] Seq=72
+[RETRANSMIT] Seq=73
+[RETRANSMIT] Seq=74
+[RETRANSMIT] Seq=75
+[RETRANSMIT] Seq=76
+[BUFFER FLUSH] Writing buffered packet Seq=74
+[BUFFER FLUSH] Writing buffered packet Seq=75
+[BUFFER FLUSH] Writing buffered packet Seq=76
+[BUFFER FLUSH] Writing buffered packet Seq=77
+[BUFFER FLUSH] Writing buffered packet Seq=78
+[RETRANSMIT] Seq=77
+[RETRANSMIT] Seq=78
+[BUFFER FLUSH] Writing buffered packet Seq=79
+[RETRANSMIT] Seq=79
+[RCV ACK] Cumulative ACK. AckNum=73, window base advanced to 73
+[RCV DUP] Seq=75, Expected=80. Sending ACK=80
+[SEND] Data packet. Seq=80/100
+[RCV ACK] Cumulative ACK. AckNum=80, window base advanced to 80
+[RCV DUP] Seq=76, Expected=80. Sending ACK=80
+[RCV DUP] Seq=77, Expected=80. Sending ACK=80
+[RCV DUP] Seq=78, Expected=80. Sending ACK=80
+[RCV DUP] Seq=79, Expected=80. Sending ACK=80
+[RCV ACK] Cumulative ACK. AckNum=81, window base advanced to 81
+[RCV OUT-OF-ORDER] Seq=87, Expected=85. Buffered. Buffer size=1
+[RCV ACK] Cumulative ACK. AckNum=82, window base advanced to 82
+[RCV OUT-OF-ORDER] Seq=88, Expected=85. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=83, window base advanced to 83
+[RCV OUT-OF-ORDER] Seq=89, Expected=85. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=84, window base advanced to 84
+[RCV OUT-OF-ORDER] Seq=90, Expected=85. Buffered. Buffer size=4
+[RCV ACK] Cumulative ACK. AckNum=85, window base advanced to 85
+[RCV OUT-OF-ORDER] Seq=91, Expected=85. Buffered. Buffer size=5
+[RCV OUT-OF-ORDER] Seq=92, Expected=85. Buffered. Buffer size=6
+[TIMEOUT] Packet 85 timed out. Triggering GBN retransmission from base 85...
+[RETRANSMIT] Seq=85
+[RETRANSMIT] Seq=86
+[RETRANSMIT] Seq=87
+[RETRANSMIT] Seq=88
+[RETRANSMIT] Seq=89
+[BUFFER FLUSH] Writing buffered packet Seq=87
+[BUFFER FLUSH] Writing buffered packet Seq=88
+[BUFFER FLUSH] Writing buffered packet Seq=89
+[BUFFER FLUSH] Writing buffered packet Seq=90
+[BUFFER FLUSH] Writing buffered packet Seq=91
+[BUFFER FLUSH] Writing buffered packet Seq=92
+[RETRANSMIT] Seq=90
+[RCV DUP] Seq=87, Expected=93. Sending ACK=93
+[RETRANSMIT] Seq=91
+[RCV DUP] Seq=88, Expected=93. Sending ACK=93
+[RETRANSMIT] Seq=92
+[RCV ACK] Cumulative ACK. AckNum=86, window base advanced to 86
+[RCV DUP] Seq=89, Expected=93. Sending ACK=93
+[RCV DUP] Seq=90, Expected=93. Sending ACK=93
+[RCV ACK] Cumulative ACK. AckNum=93, window base advanced to 93
+[RCV DUP] Seq=91, Expected=93. Sending ACK=93
+[RCV DUP] Seq=92, Expected=93. Sending ACK=93
+[SEND] FIN packet. Seq=100
+[RCV ACK] Cumulative ACK. AckNum=94, window base advanced to 94
+[RCV ACK] Cumulative ACK. AckNum=95, window base advanced to 95
+[RCV ACK] Cumulative ACK. AckNum=96, window base advanced to 96
+[RCV ACK] Cumulative ACK. AckNum=97, window base advanced to 97
+[RCV ACK] Cumulative ACK. AckNum=98, window base advanced to 98
+[RCV ACK] Cumulative ACK. AckNum=99, window base advanced to 99
+[RCV] FIN packet. Seq=100. Sending FIN ACK...
+[RCV ACK] Cumulative ACK. AckNum=100, window base advanced to 100
+Receiver: Finished receiving file successfully!
+[RCV ACK] Cumulative ACK. AckNum=101, window base advanced to 101
+Sender: FIN ACK received. Transfer complete!
+E2E Test Passed!
+
+============================================
+Running E2E Test: Sender Drop=30%, Receiver Drop=0%
+============================================
+Receiver: Listening on port 9003...
+Sender: Read 100 chunks from file. Starting transfer to 127.0.0.1:9003...
+[SEND] Data packet. Seq=0/100
+[RCV] Expected packet received. Seq=0. AckNum=1
+[RCV OUT-OF-ORDER] Seq=4, Expected=3. Buffered. Buffer size=1
+[RCV OUT-OF-ORDER] Seq=5, Expected=3. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=1, window base advanced to 1
+[RCV OUT-OF-ORDER] Seq=6, Expected=3. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=2, window base advanced to 2
+[RCV OUT-OF-ORDER] Seq=7, Expected=3. Buffered. Buffer size=4
+[RCV ACK] Cumulative ACK. AckNum=3, window base advanced to 3
+[RCV OUT-OF-ORDER] Seq=9, Expected=3. Buffered. Buffer size=5
+[TIMEOUT] Packet 3 timed out. Triggering GBN retransmission from base 3...
+[RETRANSMIT] Seq=3
+[RETRANSMIT] Seq=4
+[RETRANSMIT] Seq=5
+[RETRANSMIT] Seq=6
+[RETRANSMIT] Seq=7
+[RETRANSMIT] Seq=8
+[RETRANSMIT] Seq=9
+[RETRANSMIT] Seq=10
+[RCV OUT-OF-ORDER] Seq=8, Expected=3. Buffered. Buffer size=6
+[RCV OUT-OF-ORDER] Seq=10, Expected=3. Buffered. Buffer size=7
+[TIMEOUT] Packet 3 timed out. Triggering GBN retransmission from base 3...
+[RETRANSMIT] Seq=3
+[RETRANSMIT] Seq=4
+[RETRANSMIT] Seq=5
+[BUFFER FLUSH] Writing buffered packet Seq=4
+[BUFFER FLUSH] Writing buffered packet Seq=5
+[BUFFER FLUSH] Writing buffered packet Seq=6
+[RETRANSMIT] Seq=6
+[RETRANSMIT] Seq=7
+[RETRANSMIT] Seq=8
+[BUFFER FLUSH] Writing buffered packet Seq=7
+[BUFFER FLUSH] Writing buffered packet Seq=8
+[BUFFER FLUSH] Writing buffered packet Seq=9
+[BUFFER FLUSH] Writing buffered packet Seq=10
+[RETRANSMIT] Seq=9
+[RETRANSMIT] Seq=10
+[RCV ACK] Cumulative ACK. AckNum=11, window base advanced to 11
+[RCV DUP] Seq=6, Expected=11. Sending ACK=11
+[RCV DUP] Seq=7, Expected=11. Sending ACK=11
+[RCV DUP] Seq=8, Expected=11. Sending ACK=11
+[RCV DUP] Seq=9, Expected=11. Sending ACK=11
+[RCV OUT-OF-ORDER] Seq=13, Expected=11. Buffered. Buffer size=1
+[RCV OUT-OF-ORDER] Seq=15, Expected=11. Buffered. Buffer size=2
+[RCV OUT-OF-ORDER] Seq=16, Expected=11. Buffered. Buffer size=3
+[RCV OUT-OF-ORDER] Seq=17, Expected=11. Buffered. Buffer size=4
+[RCV OUT-OF-ORDER] Seq=18, Expected=11. Buffered. Buffer size=5
+[TIMEOUT] Packet 11 timed out. Triggering GBN retransmission from base 11...
+[RETRANSMIT] Seq=11
+[RETRANSMIT] Seq=12
+[RETRANSMIT] Seq=13
+[RETRANSMIT] Seq=14
+[RCV OUT-OF-ORDER] Seq=12, Expected=11. Buffered. Buffer size=6
+[RETRANSMIT] Seq=15
+[RETRANSMIT] Seq=16
+[RETRANSMIT] Seq=17
+[RETRANSMIT] Seq=18
+[TIMEOUT] Packet 11 timed out. Triggering GBN retransmission from base 11...
+[RETRANSMIT] Seq=11
+[RETRANSMIT] Seq=12
+[RETRANSMIT] Seq=13
+[RETRANSMIT] Seq=14
+[RETRANSMIT] Seq=15
+[RETRANSMIT] Seq=16
+[RETRANSMIT] Seq=17
+[RCV OUT-OF-ORDER] Seq=14, Expected=11. Buffered. Buffer size=7
+[RETRANSMIT] Seq=18
+[TIMEOUT] Packet 11 timed out. Triggering GBN retransmission from base 11...
+[RETRANSMIT] Seq=11
+[RETRANSMIT] Seq=12
+[BUFFER FLUSH] Writing buffered packet Seq=12
+[BUFFER FLUSH] Writing buffered packet Seq=13
+[BUFFER FLUSH] Writing buffered packet Seq=14
+[RETRANSMIT] Seq=13
+[RETRANSMIT] Seq=14
+[BUFFER FLUSH] Writing buffered packet Seq=15
+[BUFFER FLUSH] Writing buffered packet Seq=16
+[BUFFER FLUSH] Writing buffered packet Seq=17
+[BUFFER FLUSH] Writing buffered packet Seq=18
+[RETRANSMIT] Seq=15
+[RETRANSMIT] Seq=16
+[RCV DUP] Seq=13, Expected=19. Sending ACK=19
+[RETRANSMIT] Seq=17
+[RETRANSMIT] Seq=18
+[RCV DUP] Seq=14, Expected=19. Sending ACK=19
+[RCV ACK] Cumulative ACK. AckNum=19, window base advanced to 19
+[RCV DUP] Seq=15, Expected=19. Sending ACK=19
+[RCV DUP] Seq=16, Expected=19. Sending ACK=19
+[SEND] Data packet. Seq=19/100
+[RCV DUP] Seq=17, Expected=19. Sending ACK=19
+[RCV OUT-OF-ORDER] Seq=23, Expected=22. Buffered. Buffer size=1
+[RCV OUT-OF-ORDER] Seq=26, Expected=22. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=20, window base advanced to 20
+[RCV ACK] Cumulative ACK. AckNum=21, window base advanced to 21
+[RCV OUT-OF-ORDER] Seq=27, Expected=22. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=22, window base advanced to 22
+[RCV OUT-OF-ORDER] Seq=28, Expected=22. Buffered. Buffer size=4
+[RCV OUT-OF-ORDER] Seq=29, Expected=22. Buffered. Buffer size=5
+[TIMEOUT] Packet 22 timed out. Triggering GBN retransmission from base 22...
+[RETRANSMIT] Seq=22
+[RETRANSMIT] Seq=23
+[RETRANSMIT] Seq=24
+[RETRANSMIT] Seq=25
+[RETRANSMIT] Seq=26
+[BUFFER FLUSH] Writing buffered packet Seq=23
+[RETRANSMIT] Seq=27
+[RETRANSMIT] Seq=28
+[RCV DUP] Seq=23, Expected=24. Sending ACK=24
+[RETRANSMIT] Seq=29
+[RCV ACK] Cumulative ACK. AckNum=24, window base advanced to 24
+[RCV OUT-OF-ORDER] Seq=30, Expected=25. Buffered. Buffer size=5
+[RCV ACK] Cumulative ACK. AckNum=25, window base advanced to 25
+[RCV OUT-OF-ORDER] Seq=31, Expected=25. Buffered. Buffer size=6
+[TIMEOUT] Packet 25 timed out. Triggering GBN retransmission from base 25...
+[RETRANSMIT] Seq=25
+[RETRANSMIT] Seq=26
+[BUFFER FLUSH] Writing buffered packet Seq=26
+[BUFFER FLUSH] Writing buffered packet Seq=27
+[BUFFER FLUSH] Writing buffered packet Seq=28
+[BUFFER FLUSH] Writing buffered packet Seq=29
+[BUFFER FLUSH] Writing buffered packet Seq=30
+[RETRANSMIT] Seq=27
+[RETRANSMIT] Seq=28
+[RETRANSMIT] Seq=29
+[BUFFER FLUSH] Writing buffered packet Seq=31
+[RETRANSMIT] Seq=30
+[RETRANSMIT] Seq=31
+[RCV DUP] Seq=26, Expected=32. Sending ACK=32
+[RETRANSMIT] Seq=32
+[RCV ACK] Cumulative ACK. AckNum=32, window base advanced to 32
+[RCV DUP] Seq=27, Expected=32. Sending ACK=32
+[RCV DUP] Seq=30, Expected=32. Sending ACK=32
+[RCV DUP] Seq=31, Expected=32. Sending ACK=32
+[RCV OUT-OF-ORDER] Seq=34, Expected=32. Buffered. Buffer size=1
+[RCV OUT-OF-ORDER] Seq=35, Expected=32. Buffered. Buffer size=2
+[RCV OUT-OF-ORDER] Seq=36, Expected=32. Buffered. Buffer size=3
+[RCV OUT-OF-ORDER] Seq=37, Expected=32. Buffered. Buffer size=4
+[RCV OUT-OF-ORDER] Seq=38, Expected=32. Buffered. Buffer size=5
+[TIMEOUT] Packet 32 timed out. Triggering GBN retransmission from base 32...
+[RETRANSMIT] Seq=32
+[RETRANSMIT] Seq=33
+[RETRANSMIT] Seq=34
+[RETRANSMIT] Seq=35
+[BUFFER FLUSH] Writing buffered packet Seq=34
+[BUFFER FLUSH] Writing buffered packet Seq=35
+[BUFFER FLUSH] Writing buffered packet Seq=36
+[BUFFER FLUSH] Writing buffered packet Seq=37
+[BUFFER FLUSH] Writing buffered packet Seq=[RETRANSMIT] Seq=38
+36
+[RETRANSMIT] Seq=37
+[RCV DUP] Seq=36, Expected=39. Sending ACK=39
+[RETRANSMIT] Seq=38
+[RCV DUP] Seq=37, Expected=39. Sending ACK=39
+[RETRANSMIT] Seq=39
+[RCV DUP] Seq=38, Expected=39. Sending ACK=39
+[RCV ACK] Cumulative ACK. AckNum=33, window base advanced to 33
+[RCV ACK] Cumulative ACK. AckNum=39, window base advanced to 39
+[RCV ACK] Cumulative ACK. AckNum=40, window base advanced to 40
+[RCV ACK] Cumulative ACK. AckNum=41, window base advanced to 41
+[RCV ACK] Cumulative ACK. AckNum=42, window base advanced to 42
+[RCV ACK] Cumulative ACK. AckNum=43, window base advanced to 43
+[RCV ACK] Cumulative ACK. AckNum=44, window base advanced to 44
+[RCV ACK] Cumulative ACK. AckNum=45, window base advanced to 45
+[RCV ACK] Cumulative ACK. AckNum=46, window base advanced to 46
+[RCV ACK] Cumulative ACK. AckNum=47, window base advanced to 47
+[RCV ACK] Cumulative ACK. AckNum=48, window base advanced to 48
+[RCV OUT-OF-ORDER] Seq=49, Expected=48. Buffered. Buffer size=1
+[RCV OUT-OF-ORDER] Seq=51, Expected=48. Buffered. Buffer size=2
+[RCV OUT-OF-ORDER] Seq=53, Expected=48. Buffered. Buffer size=3
+[RCV OUT-OF-ORDER] Seq=54, Expected=48. Buffered. Buffer size=4
+[RCV OUT-OF-ORDER] Seq=55, Expected=48. Buffered. Buffer size=5
+[TIMEOUT] Packet 48 timed out. Triggering GBN retransmission from base 48...
+[RETRANSMIT] Seq=48
+[BUFFER FLUSH] Writing buffered packet Seq=49
+[RETRANSMIT] Seq=49
+[RETRANSMIT] Seq=50
+[RCV DUP] Seq=49, Expected=50. Sending ACK=50
+[RETRANSMIT] Seq=51
+[RETRANSMIT] Seq=52
+[RCV OUT-OF-ORDER] Seq=52, Expected=50. Buffered. Buffer size=5
+[RETRANSMIT] Seq=53
+[RETRANSMIT] Seq=54
+[RETRANSMIT] Seq=55
+[RCV ACK] Cumulative ACK. AckNum=50, window base advanced to 50
+[RCV OUT-OF-ORDER] Seq=57, Expected=50. Buffered. Buffer size=6
+[TIMEOUT] Packet 50 timed out. Triggering GBN retransmission from base 50...
+[RETRANSMIT] Seq=50
+[RETRANSMIT] Seq=51
+[RETRANSMIT] Seq=52
+[BUFFER FLUSH] Writing buffered packet Seq=51
+[BUFFER FLUSH] Writing buffered packet Seq=52
+[BUFFER FLUSH] Writing buffered packet Seq=53
+[BUFFER FLUSH] Writing buffered packet Seq=54
+[RETRANSMIT] Seq=53
+[RETRANSMIT] Seq=54
+[RETRANSMIT] Seq=55
+[BUFFER FLUSH] Writing buffered packet Seq=55
+[RETRANSMIT] Seq=56
+[RETRANSMIT] Seq=57
+[RCV ACK] Cumulative ACK. AckNum=56, window base advanced to 56
+[RCV DUP] Seq=54, Expected=56. Sending ACK=56
+[SEND] Data packet. Seq=58/100
+[RCV OUT-OF-ORDER] Seq=58, Expected=56. Buffered. Buffer size=2
+[RCV OUT-OF-ORDER] Seq=59, Expected=56. Buffered. Buffer size=3
+[RCV OUT-OF-ORDER] Seq=60, Expected=56. Buffered. Buffer size=4
+[RCV OUT-OF-ORDER] Seq=61, Expected=56. Buffered. Buffer size=5
+[TIMEOUT] Packet 56 timed out. Triggering GBN retransmission from base 56...
+[RETRANSMIT] Seq=56
+[RETRANSMIT] Seq=57
+[RETRANSMIT] Seq=58
+[RETRANSMIT] Seq=59
+[RETRANSMIT] Seq=60
+[RETRANSMIT] Seq=61
+[RETRANSMIT] Seq=62
+[RETRANSMIT] Seq=63
+[RCV OUT-OF-ORDER] Seq=62, Expected=56. Buffered. Buffer size=6
+[RCV OUT-OF-ORDER] Seq=63, Expected=56. Buffered. Buffer size=7
+[TIMEOUT] Packet 56 timed out. Triggering GBN retransmission from base 56...
+[RETRANSMIT] Seq=56
+[RETRANSMIT] Seq=57
+[BUFFER FLUSH] Writing buffered packet Seq=57
+[BUFFER FLUSH] Writing buffered packet Seq=58
+[BUFFER FLUSH] Writing buffered packet Seq=59
+[BUFFER FLUSH] Writing buffered packet Seq=60
+[BUFFER FLUSH] Writing buffered packet Seq=61
+[BUFFER FLUSH] Writing buffered packet Seq=62
+[RETRANSMIT] Seq=58
+[RETRANSMIT] Seq=59
+[BUFFER FLUSH] Writing buffered packet Seq=63
+[RETRANSMIT] Seq=60
+[RETRANSMIT] Seq=61
+[RCV DUP] Seq=57, Expected=64. Sending ACK=64
+[RETRANSMIT] Seq=62
+[RCV DUP] Seq=59, Expected=64. Sending ACK=64
+[RETRANSMIT] Seq=63
+[RCV ACK] Cumulative ACK. AckNum=64, window base advanced to 64
+[RCV DUP] Seq=60, Expected=64. Sending ACK=64
+[RCV DUP] Seq=61, Expected=64. Sending ACK=64
+[RCV DUP] Seq=63, Expected=64. Sending ACK=64
+[RCV OUT-OF-ORDER] Seq=71, Expected=69. Buffered. Buffer size=1
+[RCV ACK] Cumulative ACK. AckNum=65, window base advanced to 65
+[RCV ACK] Cumulative ACK. AckNum=66, window base advanced to 66
+[RCV OUT-OF-ORDER] Seq=72, Expected=69. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=67, window base advanced to 67
+[RCV OUT-OF-ORDER] Seq=73, Expected=69. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=68, window base advanced to 68
+[RCV OUT-OF-ORDER] Seq=74, Expected=69. Buffered. Buffer size=4
+[RCV ACK] Cumulative ACK. AckNum=69, window base advanced to 69
+[RCV OUT-OF-ORDER] Seq=75, Expected=69. Buffered. Buffer size=5
+[RCV OUT-OF-ORDER] Seq=76, Expected=69. Buffered. Buffer size=6
+[TIMEOUT] Packet 69 timed out. Triggering GBN retransmission from base 69...
+[RETRANSMIT] Seq=69
+[RETRANSMIT] Seq=70
+[RETRANSMIT] Seq=71
+[RETRANSMIT] Seq=72
+[RETRANSMIT] Seq=73
+[RETRANSMIT] Seq=74
+[BUFFER FLUSH] Writing buffered packet Seq=71
+[BUFFER FLUSH] Writing buffered packet Seq=72
+[BUFFER FLUSH] Writing buffered packet Seq=73
+[BUFFER FLUSH] Writing buffered packet Seq=74
+[BUFFER FLUSH] Writing buffered packet Seq=75
+[BUFFER FLUSH] Writing buffered packet Seq=76
+[RETRANSMIT] Seq=75
+[RETRANSMIT] Seq=76
+[RCV DUP] Seq=72, Expected=77. Sending ACK=77
+[RCV ACK] Cumulative ACK. AckNum=70, window base advanced to 70
+[RCV DUP] Seq=73, Expected=77. Sending ACK=77
+[RCV ACK] Cumulative ACK. AckNum=77, window base advanced to 77
+[RCV DUP] Seq=74, Expected=77. Sending ACK=77
+[RCV DUP] Seq=75, Expected=77. Sending ACK=77
+[RCV ACK] Cumulative ACK. AckNum=78, window base advanced to 78
+[RCV ACK] Cumulative ACK. AckNum=79, window base advanced to 79
+[RCV ACK] Cumulative ACK. AckNum=80, window base advanced to 80
+[RCV OUT-OF-ORDER] Seq=84, Expected=83. Buffered. Buffer size=1
+[RCV ACK] Cumulative ACK. AckNum=81, window base advanced to 81
+[RCV OUT-OF-ORDER] Seq=86, Expected=83. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=82, window base advanced to 82
+[RCV OUT-OF-ORDER] Seq=88, Expected=83. Buffered. Buffer size=3
+[RCV ACK] Cumulative ACK. AckNum=83, window base advanced to 83
+[RCV OUT-OF-ORDER] Seq=89, Expected=83. Buffered. Buffer size=4
+[RCV OUT-OF-ORDER] Seq=90, Expected=83. Buffered. Buffer size=5
+[TIMEOUT] Packet 83 timed out. Triggering GBN retransmission from base 83...
+[RETRANSMIT] Seq=83
+[RETRANSMIT] Seq=84
+[RETRANSMIT] Seq=85
+[RETRANSMIT] Seq=86
+[RCV OUT-OF-ORDER] Seq=85, Expected=83. Buffered. Buffer size=6
+[RETRANSMIT] Seq=87
+[RETRANSMIT] Seq=88
+[RETRANSMIT] Seq=89
+[RETRANSMIT] Seq=90
+[TIMEOUT] Packet 83 timed out. Triggering GBN retransmission from base 83...
+[RETRANSMIT] Seq=83
+[RETRANSMIT] Seq=84
+[RETRANSMIT] Seq=85
+[RETRANSMIT] Seq=86
+[BUFFER FLUSH] Writing buffered packet Seq=84
+[BUFFER FLUSH] Writing buffered packet Seq=85
+[BUFFER FLUSH] Writing buffered packet Seq=86
+[RETRANSMIT] Seq=87
+[RETRANSMIT] Seq=88
+[RETRANSMIT] Seq=89
+[RETRANSMIT] Seq=90
+[RCV ACK] Cumulative ACK. AckNum=87, window base advanced to 87
+[RCV DUP] Seq=84, Expected=87. Sending ACK=87
+[SEND] Data packet. Seq=91/100
+[RCV DUP] Seq=85, Expected=87. Sending ACK=87
+[RCV DUP] Seq=86, Expected=87. Sending ACK=87
+[BUFFER FLUSH] Writing buffered packet Seq=88
+[BUFFER FLUSH] Writing buffered packet Seq=89
+[BUFFER FLUSH] Writing buffered packet Seq=90
+[RCV DUP] Seq=88, Expected=91. Sending ACK=91
+[RCV ACK] Cumulative ACK. AckNum=91, window base advanced to 91
+[RCV ACK] Cumulative ACK. AckNum=92, window base advanced to 92
+[RCV OUT-OF-ORDER] Seq=97, Expected=95. Buffered. Buffer size=1
+[RCV ACK] Cumulative ACK. AckNum=93, window base advanced to 93
+[SEND] FIN packet. Seq=100
+[RCV ACK] Cumulative ACK. AckNum=94, window base advanced to 94
+[RCV OUT-OF-ORDER] Seq=99, Expected=95. Buffered. Buffer size=2
+[RCV ACK] Cumulative ACK. AckNum=95, window base advanced to 95
+[TIMEOUT] Packet 95 timed out. Triggering GBN retransmission from base 95...
+[RETRANSMIT] Seq=95
+[RETRANSMIT] Seq=96
+[RETRANSMIT] Seq=97
+[RETRANSMIT] Seq=98
+[RETRANSMIT] Seq=99
+[RETRANSMIT] Seq=100
+[RCV ACK] Cumulative ACK. AckNum=96, window base advanced to 96
+[RCV OUT-OF-ORDER] Seq=98, Expected=96. Buffered. Buffer size=3
+[RCV] FIN packet out-of-order. Seq=100, Expected=96. Replying with ACK=96
+[TIMEOUT] Packet 96 timed out. Triggering GBN retransmission from base 96...
+[RETRANSMIT] Seq=96
+[RETRANSMIT] Seq=97
+[RETRANSMIT] Seq=98
+[RETRANSMIT] Seq=99
+[RETRANSMIT] Seq=100
+[RCV] FIN packet out-of-order. Seq=100, Expected=96. Replying with ACK=96
+[TIMEOUT] Packet 96 timed out. Triggering GBN retransmission from base 96...
+[RETRANSMIT] Seq=96
+[RETRANSMIT] Seq=97
+[BUFFER FLUSH] Writing buffered packet Seq=97
+[BUFFER FLUSH] Writing buffered packet Seq=98
+[BUFFER FLUSH] Writing buffered packet Seq=99
+[RETRANSMIT] Seq=98
+[RETRANSMIT] Seq=99
+[RETRANSMIT] Seq=100
+[RCV DUP] Seq=99, Expected=100. Sending ACK=100
+[RCV ACK] Cumulative ACK. AckNum=100, window base advanced to 100
+[RCV] FIN packet. Seq=100. Sending FIN ACK...
+[RCV ACK] Cumulative ACK. AckNum=101, window base advanced to 101
+Sender: FIN ACK received. Transfer complete!
+Receiver: Finished receiving file successfully!
+E2E Test Passed!
+
+All E2E tests completed successfully!
+<end of output>
+Test time =   6.21 sec
+----------------------------------------------------------
+Test Passed.
+"test_e2e" end time: Jul 02 17:22 IST
+"test_e2e" time elapsed: 00:00:06
+----------------------------------------------------------
+
+End testing: Jul 02 17:22 IST

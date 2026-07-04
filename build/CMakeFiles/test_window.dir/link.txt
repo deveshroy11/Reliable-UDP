@@ -1,0 +1,1 @@
+/usr/bin/c++ -fuse-ld=bfd -fuse-ld=bfd -fuse-ld=bfd -fuse-ld=bfd -Wl,--dependency-file=CMakeFiles/test_window.dir/link.d CMakeFiles/test_window.dir/tests/test_window.cpp.o CMakeFiles/test_window.dir/src/window.cpp.o CMakeFiles/test_window.dir/src/packet.cpp.o -o test_window
